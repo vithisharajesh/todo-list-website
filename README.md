@@ -18,9 +18,7 @@ A simple and responsive To-Do List web application built using HTML, CSS, and Ja
 
 ## 🚀 How to Run
 1. Clone this repository:
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_LINK
-   ```
+    https://github.com/vithisharajesh/todo-list-website.git
 2. Open the project folder.
 3. Run `index.html` in your browser.
 
